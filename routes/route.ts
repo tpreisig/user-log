@@ -1,7 +1,7 @@
 import express, { Router, type Request, type Response } from 'express';
 import { fileURLToPath } from 'url';
 import { dirname, join } from 'path';
-import dataLog from '../middleware/entryLog.ts';
+import dataLog from '../utils/entryLog.ts';
 import bcrypt from 'bcryptjs';
 
 const router: Router = express.Router();
